@@ -51,8 +51,7 @@ const Portfolio = () => {
       description:
         "Personal portfolio showcasing projects, skills and coding profiles.",
       tech: "React • Tailwind",
-      github: "#",
-      live: "#",
+      github: "https://github.com/Devanshchabba/Portfolio",
     },
   ];
 
